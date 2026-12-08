@@ -1,0 +1,12 @@
+{
+  "name": "amr-unit2-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D animated educational documentary renderer for Autonomous Mobile Robots Unit II",
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "katex": "^0.16.11",
+    "puppeteer-core": "^23.6.0",
+    "three": "^0.169.0"
+  }
+}

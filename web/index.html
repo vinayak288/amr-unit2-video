@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMR Unit II 3D Interactive Visualizer | Autonomous Mobile Robots</title>
+  <meta name="description" content="Interactive 3D Three.js and KaTeX educational visualizer for Autonomous Mobile Robots Unit II: Mapping, Occupancy Grids, Path Planning, and Navigation." />
+  <link rel="stylesheet" href="./vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./vendor/katex/katex.min.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.min.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="gl" width="1920" height="1080"></canvas>
+  <div id="hud"></div>
+  <div id="curtain"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
